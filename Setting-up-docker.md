@@ -1,3 +1,2 @@
-## Channel 360 wiki repository
-
-Head over to the [wiki](https://github.com/Satisfic-Pte/c360_wiki/wiki) section.
+### Setting up docker
++ [PostgreSQL](https://github.com/Satisfic-Pte/c360_wiki/wiki/Run-Postgres-on-Docker)
