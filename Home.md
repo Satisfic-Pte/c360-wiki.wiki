@@ -1,1 +1,1 @@
-Welcome to the c360_wiki wiki!
+### Welcome to the Channel 360 wiki!
